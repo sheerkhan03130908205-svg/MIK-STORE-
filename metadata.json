@@ -1,0 +1,6 @@
+{
+  "name": "MIK STORE",
+  "description": "MIK STORE — Pakistan's curated multi-category luxury e-commerce marketplace featuring electronics, fashion, beauty, home, and lifestyle essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
